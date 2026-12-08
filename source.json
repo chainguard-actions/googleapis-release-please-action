@@ -1,6 +1,16 @@
 {
   "owner": "googleapis",
   "repo": "release-please-action",
-  "version": "",
-  "url": "https://github.com/googleapis/release-please-action"
+  "version": "v5.0.1",
+  "commit_sha": "21a2b05a5faf3c5fea4996318c611f7d506ce848",
+  "url": "https://github.com/googleapis/release-please-action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/googleapis/release-please-action/v5.0.1/sha256-b19804d9cfe6819a27dace26a6eb739d8386552bdfab66c0489bf7a3d7586589.tar.gz",
+    "sha256": "b19804d9cfe6819a27dace26a6eb739d8386552bdfab66c0489bf7a3d7586589",
+    "size_bytes": 1029174
+  }
 }
