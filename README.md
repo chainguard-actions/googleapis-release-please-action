@@ -13,6 +13,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v5.0.1 | [`v5.0.1`](https://github.com/chainguard-actions/googleapis-release-please-action/tree/v5.0.1) | [`21a2b05`](https://github.com/googleapis/release-please-action/commit/21a2b05a5faf3c5fea4996318c611f7d506ce848) | [`HARDENING.md`](https://github.com/chainguard-actions/googleapis-release-please-action/blob/v5.0.1/HARDENING.md) |
 | v5.0.2 | [`v5.0.2`](https://github.com/chainguard-actions/googleapis-release-please-action/tree/v5.0.2) | [`668c1de`](https://github.com/googleapis/release-please-action/commit/668c1de704f17c706ec89857d41bc761a4835d9a) | [`HARDENING.md`](https://github.com/chainguard-actions/googleapis-release-please-action/blob/v5.0.2/HARDENING.md) |
 | v5.0.3 | [`v5.0.3`](https://github.com/chainguard-actions/googleapis-release-please-action/tree/v5.0.3) | [`551209b`](https://github.com/googleapis/release-please-action/commit/551209b7dd10cb61b2fbcdce28aa097d1e689759) | [`HARDENING.md`](https://github.com/chainguard-actions/googleapis-release-please-action/blob/v5.0.3/HARDENING.md) |
+| v5.0.4 | [`v5.0.4`](https://github.com/chainguard-actions/googleapis-release-please-action/tree/v5.0.4) | [`27f1e90`](https://github.com/googleapis/release-please-action/commit/27f1e904f8f8f51ba798e71484ab92895a74d0dc) | [`HARDENING.md`](https://github.com/chainguard-actions/googleapis-release-please-action/blob/v5.0.4/HARDENING.md) |
 
 ## Privacy
 
